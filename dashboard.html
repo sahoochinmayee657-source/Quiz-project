@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2 id="welcome"></h2>
+  <button onclick="startQuiz()">Start Quiz</button>
+  <button onclick="logout()">Logout</button>
+</div>
+
+<script src="js/storage.js"></script>
+<script>
+checkAuth();
+
+document.getElementById("welcome").innerText =
+  "Welcome " + localStorage.getItem("currentUser");
+
+function startQuiz(){
+  window.location.href = "quiz.html";
+}
+</script>
+</body>
+</html>
